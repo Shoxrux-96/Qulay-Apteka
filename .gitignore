@@ -1,0 +1,73 @@
+# ========================
+# Python / FastAPI Backend
+# ========================
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/.env
+backend/*.log
+backend/uploads/
+backend/.ruff_cache/
+.ruff_cache/
+
+# Alembic
+# (alembic/versions/ saqlansin, lekin local DB state yo'q)
+
+# ========================
+# Node.js / React Frontend
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Bun
+frontend/bun.lockb
+
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# ========================
+# Database
+# ========================
+*.db
+*.sqlite
+*.sqlite3
+backup.sql
+
+# ========================
+# IDE & Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ========================
+# OS
+# ========================
+desktop.ini
+$RECYCLE.BIN/
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

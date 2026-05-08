@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /pos
+Disallow: /sales
+Disallow: /medicines
+Disallow: /inventory
+Disallow: /branches
+Disallow: /debts
+Disallow: /marketplace
+Disallow: /orders
+Disallow: /campaigns
+Disallow: /subscription
+Disallow: /users
+Disallow: /reports
+Disallow: /owner/
+Disallow: /factory/
+Disallow: /auth
+Disallow: /blocked
+Disallow: /api/
+
+Sitemap: https://qulay-apteka.uz/sitemap.xml

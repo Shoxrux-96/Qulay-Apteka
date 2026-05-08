@@ -1,0 +1,1 @@
+ALTER TABLE public.medicines ADD COLUMN unit_quantity numeric NULL DEFAULT NULL;

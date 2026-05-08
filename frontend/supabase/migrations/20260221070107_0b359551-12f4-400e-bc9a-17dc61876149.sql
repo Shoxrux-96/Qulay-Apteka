@@ -1,0 +1,7 @@
+
+ALTER TABLE public.marketplace_products
+ADD COLUMN IF NOT EXISTS manufacturer_country TEXT DEFAULT '',
+ADD COLUMN IF NOT EXISTS inn TEXT DEFAULT '',
+ADD COLUMN IF NOT EXISTS batch_number TEXT DEFAULT '',
+ADD COLUMN IF NOT EXISTS expire_date DATE DEFAULT NULL,
+ADD COLUMN IF NOT EXISTS storage_temperature TEXT DEFAULT '';

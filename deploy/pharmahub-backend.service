@@ -1,0 +1,38 @@
+[Unit]
+Description=QulayApteka FastAPI Backend (gunicorn + uvicorn workers)
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/pharmahub/backend
+Environment="PATH=/var/www/pharmahub/backend/venv/bin"
+
+# CPU yadrolari × 2 + 1 ta worker (min 4, max 8)
+ExecStart=/var/www/pharmahub/backend/venv/bin/gunicorn app.main:app \
+    --workers 4 \
+    --worker-class uvicorn.workers.UvicornWorker \
+    --bind 127.0.0.1:8010 \
+    --worker-connections 1000 \
+    --timeout 60 \
+    --keepalive 5 \
+    --access-logfile /var/log/pharmahub/access.log \
+    --error-logfile /var/log/pharmahub/error.log \
+    --log-level warning
+
+# Crash bo'lganda avtomatik qayta ishga tushirish
+Restart=always
+RestartSec=5
+
+# Xotira limiti (agar belgilasangiz)
+# MemoryLimit=512M
+
+# Loglar — journalctl -u pharmahub-backend -f
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=pharmahub-backend
+
+[Install]
+WantedBy=multi-user.target

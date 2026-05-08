@@ -1,0 +1,8 @@
+project_id = "ffhxkkmmckzrzqlgewhx"
+
+[functions.create-staff-user]
+verify_jwt = false
+
+[functions.update-staff-password]
+verify_jwt = false
+
